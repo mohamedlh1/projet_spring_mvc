@@ -1,0 +1,15 @@
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\config\AppInitializer.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\config\JpaConfig.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\config\WebConfig.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\controller\ClientController.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\controller\CommandeController.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\controller\HomeController.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\controller\PlatController.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\dao\ClientRepository.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\dao\CommandeRepository.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\dao\PlatRepository.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\model\Client.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\model\Commande.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\model\Plat.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\model\StatutCommande.java
+D:\ESSAT\Outils Formels Dev\RestaurantManager-main\src\main\java\tn\essat\restaurant\service\CommandeService.java

@@ -1,0 +1,318 @@
+:root {
+    --rm-dark: #0f172a;
+    --rm-dark-2: #1e293b;
+    --rm-accent: #d97706;
+    --rm-accent-hover: #b45309;
+    --rm-accent-soft: #fef3c7;
+    --rm-bg: #f8fafc;
+    --rm-border: #e2e8f0;
+    --rm-text: #1e293b;
+    --rm-muted: #64748b;
+    --rm-radius: 14px;
+    --rm-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    --rm-shadow-hover: 0 10px 28px rgba(15, 23, 42, 0.09);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--rm-bg);
+    color: var(--rm-text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navbar */
+.navbar-custom {
+    background: linear-gradient(135deg, var(--rm-dark) 0%, var(--rm-dark-2) 100%);
+    padding: 0.85rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navbar-custom .navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    font-size: 1.2rem;
+}
+
+.navbar-custom .nav-link {
+    color: rgba(255, 255, 255, 0.78);
+    font-weight: 500;
+    font-size: 0.92rem;
+    padding: 0.5rem 0.9rem !important;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    margin-left: 0.15rem;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Titres & Boutons */
+.page-title {
+    font-weight: 700;
+    color: var(--rm-dark);
+    letter-spacing: -0.4px;
+    font-size: 1.55rem;
+}
+
+.btn-accent {
+    background: linear-gradient(135deg, #f59e0b 0%, var(--rm-accent) 100%);
+    color: #ffffff;
+    border: none;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0.55rem 1.15rem;
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.25);
+    transition: all 0.2s ease;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+    background: linear-gradient(135deg, var(--rm-accent) 0%, var(--rm-accent-hover) 100%);
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(217, 119, 6, 0.35);
+}
+
+/* Cartes */
+.card {
+    border: 1px solid var(--rm-border);
+    border-radius: var(--rm-radius);
+    box-shadow: var(--rm-shadow);
+    background: #ffffff;
+}
+
+.card-header-clean {
+    background: transparent;
+    border-bottom: 1px solid var(--rm-border);
+    padding: 1.1rem 1.4rem;
+}
+
+/* Formulaires & Filtres */
+.form-control,
+.form-select {
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    padding: 0.55rem 0.85rem;
+    font-size: 0.92rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--rm-accent);
+    box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.15);
+}
+
+.filter-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--rm-muted);
+    margin-bottom: 0.35rem;
+}
+
+/* Tableaux */
+.table-pro thead th {
+    background-color: #f8fafc;
+    color: var(--rm-muted);
+    font-size: 0.74rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    border-bottom: 1px solid var(--rm-border);
+    padding: 0.9rem 1rem;
+    white-space: nowrap;
+}
+
+.table-pro tbody td {
+    padding: 0.95rem 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.92rem;
+}
+
+.table-pro tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Prix & Badges */
+.price {
+    font-weight: 700;
+    color: var(--rm-dark);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.order-id-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f1f5f9;
+    color: var(--rm-dark);
+    font-weight: 700;
+    font-size: 0.82rem;
+    padding: 0.3rem 0.65rem;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.order-id-badge:hover {
+    background-color: var(--rm-accent-soft);
+    color: var(--rm-accent-hover);
+}
+
+.plat-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background-color: #f1f5f9;
+    color: #334155;
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
+    padding: 0.2rem 0.65rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    margin: 0.12rem 0.15rem 0.12rem 0;
+}
+
+.plat-chip-qty {
+    background-color: var(--rm-dark);
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 0.05rem 0.4rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.avatar-circle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+    color: var(--rm-dark);
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Pilules de statut */
+.status-pill {
+    border-radius: 999px;
+    padding: 0.38rem 0.95rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid var(--rm-border);
+    background: #ffffff;
+    color: var(--rm-muted);
+    transition: all 0.2s ease;
+}
+
+.status-pill:hover {
+    border-color: var(--rm-dark);
+    color: var(--rm-dark);
+}
+
+.status-pill.active {
+    background: var(--rm-dark);
+    border-color: var(--rm-dark);
+    color: #ffffff;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.18);
+}
+
+/* Lignes du formulaire de commande */
+.order-line-row {
+    background-color: #f8fafc;
+    border: 1px solid var(--rm-border);
+    border-radius: 12px;
+    padding: 0.9rem;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.order-line-row:hover {
+    border-color: #cbd5e1;
+    background-color: #ffffff;
+}
+
+.qty-group .btn {
+    border-color: #cbd5e1;
+    background: #ffffff;
+    color: var(--rm-dark);
+}
+
+.qty-group .btn:hover {
+    background: #f1f5f9;
+}
+
+/* Pagination */
+.pagination-pro .page-link {
+    border: 1px solid var(--rm-border);
+    color: var(--rm-text);
+    border-radius: 9px !important;
+    margin: 0 3px;
+    font-size: 0.86rem;
+    font-weight: 500;
+    padding: 0.45rem 0.8rem;
+}
+
+.pagination-pro .page-item.active .page-link {
+    background-color: var(--rm-dark);
+    border-color: var(--rm-dark);
+    color: #ffffff;
+}
+
+.pagination-pro .page-item.disabled .page-link {
+    background-color: #f8fafc;
+    color: #94a3b8;
+}
+
+/* Hero & Stat cards (compatibilité tableau de bord) */
+.hero {
+    background: linear-gradient(135deg, var(--rm-dark) 0%, #1e293b 65%, #334155 100%);
+    color: #ffffff;
+    padding: 2rem 2.2rem;
+    border-radius: 18px;
+    box-shadow: var(--rm-shadow);
+}
+
+.stat-card {
+    border-radius: 14px;
+    padding: 1.3rem 1.4rem;
+    color: #ffffff;
+    box-shadow: var(--rm-shadow);
+}
+
+.stat-card i { font-size: 2rem; opacity: 0.85; }
+.stat-card h2 { font-weight: 700; margin: 0.2rem 0 0; }
+.bg-g1 { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+.bg-g2 { background: linear-gradient(135deg, #d97706, #b45309); }
+.bg-g3 { background: linear-gradient(135deg, #f59e0b, #ea580c); }
+.bg-g4 { background: linear-gradient(135deg, #10b981, #059669); }
+
+footer {
+    color: var(--rm-muted);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--rm-border);
+    background: #ffffff;
+    margin-top: 3rem;
+}
+
+/* Impression de la facture */
+@media print {
+    .navbar, footer, .d-print-none { display: none !important; }
+    body { background: #ffffff; }
+    .card { box-shadow: none; border: 1px solid #cbd5e1; }
+}
